@@ -24,24 +24,18 @@ A passionate **Python / Django Developer** focused on building clean, scalable b
 ### 📊 GitHub Stats
 
 
-<table>
-  <tr>
-    <td width="50%">
-      <img
-        src="https://github-readme-stats-eight-theta.vercel.app/api?username=Gayrat17&show_icons=true&theme=algolia&hide_border=true"
-        alt="Gayrat17 GitHub Stats"
-        width="100%"
-      />
-    </td>
-    <td width="50%">
-      <img
-        src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Gayrat17&layout=compact&theme=algolia&hide_border=true"
-        alt="Gayrat17 Top Languages"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Gayrat17&show_icons=true&theme=algolia&hide_border=true"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gayrat17&layout=compact&theme=algolia&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
+</div>
 
 ---
 
